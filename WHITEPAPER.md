@@ -52,7 +52,7 @@ If two valid blocks arrive at nearly the same time, nodes can retain both branch
 
 A block reward consists of the subsidy and the transaction fees in that block. Fees are the difference between transaction inputs and outputs. They transfer existing units rather than create new ones. As the subsidy falls, fees can account for a larger share of block producer revenue.
 
-The proposed mainnet cap is **21,000,000 PQ**. A **6,930,000 PQ founder allocation (33% of maximum supply)** is assigned at genesis, and the remaining **14,070,000 PQ (67%)** is reserved for block subsidies. The entire founder allocation is locked until **ten years after mainnet genesis**, when it becomes spendable all at once. Before the boundary, consensus rules reject any transaction that spends these outputs. The mainnet parameters must specify the founder addresses, the chain-time rule for determining the unlock, and the exact subsidy schedule. The local prototype contains no founder allocation.
+The proposed mainnet supply cap is **21,000,000 PQ**. The current prototype starts from an empty genesis. Before any mainnet launch, the project will publish the complete genesis allocation, any spending restrictions, and the block subsidy schedule so that independent nodes can verify issuance.
 
 ## Reclaiming Disk Space
 

@@ -5,7 +5,7 @@ PQChain is an open-source **post-quantum cryptography (PQC) cryptocurrency proto
 **Founder:** [@RRXXXZZZ](https://github.com/RRXXXZZZ)
 
 - **Whitepaper:** [PDF](./WHITEPAPER.pdf) · [Markdown](./WHITEPAPER.md) · [LaTeX source](./WHITEPAPER.tex)
-- **Proposed issuance:** [Supply and founder lockup](./TOKENOMICS.md)
+- **Proposed issuance:** [Supply and genesis rules](./TOKENOMICS.md)
 
 ## Quick start
 
@@ -39,6 +39,6 @@ node "$CLI" verify
 
 ## Implementation status
 
-The prototype implements UTXO accounting, ML-DSA-44 signing and verification, block construction, and full ledger replay. It uses a deliberately easy fixed proof-of-work target and an empty genesis. Networking, fork choice, reorganizations, and the proposed founder allocation and ten-year lockup are not implemented. There is no mainnet or public sale, and demo coins have no value.
+The prototype implements UTXO accounting, ML-DSA-44 signing and verification, block construction, and full ledger replay. It uses a deliberately easy fixed proof-of-work target and an empty genesis. Networking, fork choice, and reorganizations are not implemented. There is no mainnet or public sale, and demo coins have no value.
 
 The code is available under the [MIT License](./LICENSE).
