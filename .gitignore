@@ -1,0 +1,10 @@
+# The CLI allows arbitrary wallet and ledger file names. Keep local state
+# outside the repository; these common formats are also ignored here.
+*.json
+*.lock
+*.tmp
+*.pem
+*.key
+.env
+.env.*
+.DS_Store
