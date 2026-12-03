@@ -2,6 +2,8 @@
 
 PQChain is an open-source **post-quantum cryptography (PQC) cryptocurrency prototype**. Its independent UTXO ledger authorizes native payments with **ML-DSA-44**, the module-lattice digital signature scheme specified in NIST FIPS 204. It uses double SHA-256 proof of work to link blocks. It is not a Bitcoin fork and does not connect to the Bitcoin network.
 
+**Founder:** [@RRXXXZZZ](https://github.com/RRXXXZZZ)
+
 - **Whitepaper:** [PDF](./WHITEPAPER.pdf) · [Markdown](./WHITEPAPER.md) · [LaTeX source](./WHITEPAPER.tex)
 - **Proposed issuance:** [Supply and founder lockup](./TOKENOMICS.md)
 

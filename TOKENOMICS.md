@@ -4,7 +4,7 @@ This proposal describes future mainnet issuance. The current prototype starts fr
 
 | Allocation | Amount | Share of maximum supply |
 | --- | ---: | ---: |
-| Founder allocation at genesis, locked for ten years | 6,930,000 PQ | 33% |
+| Proposed allocation at genesis to project founder [@RRXXXZZZ](https://github.com/RRXXXZZZ), locked for ten years | 6,930,000 PQ | 33% |
 | Reserved for issuance through block subsidies | 14,070,000 PQ | 67% |
 | Maximum supply | 21,000,000 PQ | 100% |
 
